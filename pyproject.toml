@@ -7,7 +7,11 @@ name = "agent-fundamentals-labs"
 version = "0.1.0"
 description = "Practical engineering labs for enterprise agent fundamentals"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "langchain>=1.0,<2.0",
+    "langchain-openai>=1.0,<2.0",
+    "python-dotenv>=1.0,<2.0",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
