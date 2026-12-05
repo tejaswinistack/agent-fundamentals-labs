@@ -75,7 +75,7 @@ def main():
 
     print("Response details:", response.content)
     print("Response Tool details:",response.tool_calls)
-
+    
     # execute tool calls if any
     if response.tool_calls:
         tool_exec_resp=execute_tools(response,tool_registry)
@@ -85,7 +85,7 @@ def main():
         conversation_history.extend(tool_exec_resp)
 
     print("\n\nConversation history:", conversation_history)
-
+    
     # make 2nd LLM call post suggested tool execution
     response_2=model_with_tools.invoke(conversation_history)
 
