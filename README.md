@@ -1,43 +1,33 @@
 # Agent Fundamentals Labs
 
-Practical implementations exploring the architecture, engineering and execution mechanics of AI agents.
+Hands-on implementations exploring the architecture, core concepts and engineering practices behind AI agents.
 
-## Learning Objectives
+## Overview
 
-- Understand agent architecture and execution lifecycles.
-- Explore agent frameworks and their underlying abstractions.
-- Implement tool calling and controlled agent execution.
-- Understand reliability, validation and human intervention.
-- Develop enterprise-oriented agent engineering capabilities.
+This repository focuses on understanding how AI agents work, exploring the abstractions provided by agent frameworks, and implementing the core building blocks of agent-based systems.
+
+The experiments cover agent architecture, tool execution, reasoning, and execution control, with an emphasis on practical implementation and engineering considerations.
 
 ## Technology Stack
 
 - Python
-- LangChain (initial implementation framework)
-
-## Repository Structure
-
-agent-fundamentals-labs/
-├── experiments/
-│   └── agent_architecture/
-├── src/
-│   └── agent_fundamentals/
-├── pyproject.toml
-├── README.md
-└── .gitignore
+- LangChain
+- OpenAI
 
 ## Implementation Approach
 
-Experiments are organised around agent engineering capabilities rather than individual frameworks.
+Experiments are organised around agent engineering concepts and capabilities rather than individual frameworks.
 
-The focus is on understanding underlying mechanics, implementation decisions and enterprise engineering considerations.
+Each implementation explores a specific concept, its underlying mechanics, and the design decisions involved in applying it to real-world systems.
 
-## Learning Scope
+## Scope
 
 1. Agent Architecture and Fundamentals
 2. Framework Architecture and Abstractions
-3. Prompt and Message Management
-4. Runnables and Composition
-5. Tool Calling and Execution
-6. Agent Execution
-7. Agent Reliability and Control
+3. Tool Calling and Execution
+4. Agent Reasoning
+5. Agent Control
+
+## Repository Scope
+
+This repository focuses on individual experiments and foundational agent engineering concepts. More advanced capabilities, including knowledge retrieval, orchestration and enterprise application development, are explored separately.
